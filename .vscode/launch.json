@@ -1,0 +1,18 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Run UnireminCompiler",
+      "type": "cppdbg",
+      "request": "launch",
+      "program": "${workspaceFolder}/uniremin",
+      "args": [],
+      "stopAtEntry": false,
+      "cwd": "${workspaceFolder}",
+      "externalConsole": true,
+      "MIMode": "gdb",
+      "preLaunchTask": "build UnireminCompiler"
+    }
+  ]
+}
+
